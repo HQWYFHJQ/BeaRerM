@@ -1,0 +1,17 @@
+# Build output
+build/
+*.apk
+*.apk.idsig
+
+# Signing key generated locally by build.sh. Never commit this.
+.keystore.jks
+*.jks
+*.keystore
+
+# Editor / OS
+.idea/
+*.iml
+.DS_Store
+
+# Screenshot mockup sources (rendering scaffolding, not part of the app)
+docs/mockup/
