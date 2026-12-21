@@ -198,4 +198,4 @@ Other limits:
 
 ## License
 
-MIT.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

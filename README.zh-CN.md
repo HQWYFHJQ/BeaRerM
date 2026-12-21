@@ -171,4 +171,4 @@ adb shell "su 0 sh -c 'ls /dev/ | grep -E \"^(tty|smd|at_|stty)\"'"
 
 ## 许可证
 
-MIT。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
