@@ -100,6 +100,8 @@ Cellular-Z、Cellular Pro 这类常见的信号分析应用是通过高通 DIAG 
 
 产物是 `BeaRerM.apk`，小于 30 KB。
 
+GitHub Actions 会在推送到 `main`、针对 `main` 的 Pull Request 时自动构建，也可在 Actions 页面手动运行。完成后下载 `BeaRerM-android-apks` 构建产物，其中包含 `BeaRerM-armv7.apk`、`BeaRerM-arm64-v8a.apk` 和 `BeaRerM-universal.apk`。由于应用不包含 native 库，三个文件内容相同，均可安装在 ARMv7 和 ARM64 设备上。CI 每次运行都会生成临时签名密钥，因此不同运行生成的 APK 不能覆盖升级之前由其他密钥签名的安装。
+
 ## 安装
 
 ```sh
