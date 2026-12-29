@@ -115,6 +115,8 @@ On first run the script generates a signing keystore at `.keystore.jks`. Keep th
 
 Output is `BeaRerM.apk`, under 30 KB.
 
+GitHub Actions also builds on pushes and pull requests to `main`, and can be run manually from the Actions tab. Download the `BeaRerM-android-apks` artifact from the completed run. It contains `BeaRerM-armv7.apk`, `BeaRerM-arm64-v8a.apk`, and `BeaRerM-universal.apk`; these are identical copies because the app has no native libraries, so any of them works on both ARMv7 and ARM64. CI creates a temporary signing key for each run, so CI APKs cannot upgrade an installation signed by a previous run.
+
 ## Install
 
 ```sh
